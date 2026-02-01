@@ -25,9 +25,38 @@ class Developer:
         
     def say_hi(self):
         print("Obrigado por visitar meu perfil! Vamos criar algo incrível juntos? 🚀")
+        
+    def profile(self):
+        return {
+            "name": self.name,
+            "role": self.role,
+            "languages": self.language_spoken,
+            "focus": self.current_focus
+        }
+        
+    def qr_code(self, file_name="davi_oliveira_qr.png"):
+        import qrcode
+        
+        if not file_name.endswith('.png'):
+            file_name += '.png'
+        
+        qr = qrcode.QRCode(
+            version=1,
+            error_correction=qrcode.constants.ERROR_CORRECT_L,
+            box_size=10,
+            border=4,
+        )
+        qr.add_data("https://www.davioli12.github.io/portifolio/")
+        qr.make(fit=True)
+        
+        img = qr.make_image(fill_color="black", back_color="white")
+        img.save(file_name)
+        return f"QR code saved as {file_name}"
 
 me = Developer()
 me.say_hi()
+print(me.profile())
+print(me.qr_code())
 ```
 
 Desenvolvedor apaixonado por tecnologia, sempre em busca de aprender e criar soluções inovadoras. Do front-end elegante ao back-end robusto, gosto de dominar todas as camadas do desenvolvimento.
