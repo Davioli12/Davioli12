@@ -1,0 +1,177 @@
+/*
+========================================
+TEMA LIGHT
+========================================
+*/
+
+body.light-theme {
+
+    --bg-color: #f1f5f9;
+    --background-color: #f1f5f9;
+    --background-color-full: #e2e8f0;
+
+    --header-color: #ffffff;
+    --background-color: #ffffff;
+
+    --card-color: #ffffff;
+    --text-color: #0f172a;
+    --background-color-full: #e2e8f0;
+
+    --secondary-text: #475569;
+    --text-secondary: #475569;
+
+    --input-bg: #ffffff;
+    --background-color: #ffffff;
+
+    --border-color: #cbd5e1;
+
+    --accent-color: #2563eb;
+    --hover-color: #2563eb;
+    --hover-color-fort: #1d4ed8;
+
+    --button-bg: #2563eb;
+    --button-text: #ffffff;
+}
+
+
+/*
+========================================
+GLOBAL
+========================================
+*/
+
+* {
+
+    transition:
+        background 0.3s,
+        color 0.3s,
+        border-color 0.3s;
+}
+
+
+body {
+
+    background:
+        var(--bg-color);
+
+    color:
+        var(--text-color);
+}
+
+
+/*
+========================================
+HEADER
+========================================
+*/
+
+header {
+
+    background:
+        var(--header-color);
+
+    color:
+        var(--text-color);
+}
+
+
+/*
+========================================
+CARDS
+========================================
+*/
+
+.project,
+.present {
+
+    background:
+        var(--card-color);
+
+    border:
+        1px solid var(--border-color);
+
+    color:
+        var(--text-color);
+}
+
+
+/*
+========================================
+TEXTOS
+========================================
+*/
+
+p {
+
+    color:
+        var(--secondary-text);
+}
+
+
+h1,
+h2,
+h3 {
+
+    color:
+        var(--text-color);
+}
+
+
+/*
+========================================
+INPUT
+========================================
+*/
+
+input {
+
+    background:
+        var(--input-bg);
+
+    color:
+        var(--text-color);
+
+    border:
+        1px solid var(--border-color);
+}
+
+
+/*
+========================================
+BOTÕES
+========================================
+*/
+
+button {
+
+    background:
+        var(--button-bg);
+
+    color:
+        var(--button-text);
+
+    border:
+        none;
+
+    padding:
+        10px 16px;
+
+    border-radius:
+        8px;
+
+    cursor:
+        pointer;
+}
+
+
+/*
+========================================
+LINKS
+========================================
+*/
+
+a {
+
+    color:
+        var(--accent-color);
+}

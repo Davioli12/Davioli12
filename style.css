@@ -1,0 +1,313 @@
+:root  {
+    /* Fundo */
+    --background-color: #101b2b;
+    --background-color-full: #26303f;
+
+    /* Destaque */
+    --hover-color: #58a6ff;
+    --hover-color-fort: #1f6feb;
+
+    /* Texto */
+    --text-color: #e6edf3;
+    --text-secondary: #8b949e;
+
+    /* Bordas */
+    --border-color: #30363d;
+
+    /* Tema variáveis adicionais */
+    --bg-color: #101b2b;
+    --header-color: #101b2b;
+    --card-color: #26303f;
+    --secondary-text: #8b949e;
+    --input-bg: #101b2b;
+    --accent-color: #58a6ff;
+    --button-bg: #1f6feb;
+    --button-text: #e6edf3;
+}
+
+/* ===== BODY ===== */
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background-color-full);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== HEADER ===== */
+header {
+    background-color: var(--background-color);
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.ul-header {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+}
+
+.ul-header li {
+    margin: 0 15px;
+}
+
+.ul-header a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.ul-header a:hover {
+    color: var(--hover-color);
+}
+
+/* ===== MAIN ===== */
+main {
+    padding: 20px;
+}
+
+/* ===== SEÇÕES ===== */
+.sobre-mim,
+.habilidades,
+.objetivos,
+.meus-projetos {
+    margin-bottom: 40px;
+    border: 1px solid var(--border-color);
+    padding: 20px;
+    background-color: var(--background-color);
+}
+
+/* ===== SOBRE ===== */
+.sobre-mim {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.sobre-mim img {
+    background-color: #26303f;
+    max-width: 200px;
+    border-radius: 50%;
+    margin: 20px 0;
+}
+
+/* ===== LISTAS ===== */
+.ul-habilit {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 20px;
+    gap: 13px;
+    justify-content: center;
+}
+
+.ul-habilit li {
+    margin-bottom: 5px;
+    list-style: none;
+    color: var(--text-color);
+    background-color: var(--background-color-full);
+    padding: 5px 10px;
+    text-align: center;
+}
+
+.ul-habilit li:hover {
+    background-color: var(--hover-color);
+    color: var(--text-color);
+    transform: translateY(-2px);
+    transition: 0.3s;
+}
+
+.objetivos ol {
+    margin-left: 20px;
+}
+
+/* ===== Input Repos ===== */
+.input-bar {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+.input-bar input[type="search"] {
+    padding: 8px;
+    height: 36px;
+    width: 300px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    background-color: var(--input-bg);
+    color: var(--text-color);
+}
+
+/* ===== GRID DOS REPOS ===== */
+.projetos-github,
+.projetos-grid,
+#projects {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    text-align: center;
+}
+
+/* ===== CARD ===== */
+.projeto {
+    background: var(--background-color);
+    border: 1px solid var(--border-color);
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    min-height: 220px;
+    transition: 0.3s;
+}
+
+.projeto:hover {
+    background: #21262d;
+    transform: translateY(-5px);
+}
+
+/* Estilo para cards dinâmicos */
+.project {
+    background: var(--background-color);
+    border: 1px solid var(--border-color);
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    min-height: 220px;
+    transition: 0.3s;
+}
+
+.project:hover {
+    background: var(--background-color);
+    transform: translateY(-5px);
+}
+
+.project a {
+    color: var(--hover-color);
+    text-decoration: none;
+    padding: 8px 12px;
+    border: 1px solid var(--hover-color);
+    border-radius: 5px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.project a:hover {
+    background-color: var(--hover-color);
+    color: var(--background-color);
+}
+
+.project-description {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.project-image {
+    max-width: 100%;
+    max-height: 120px;
+    object-fit: contain;
+    margin: 10px auto;
+    transition: 0.3s;
+    border-radius: 5px;
+}
+
+.project-image:hover {
+    transform: scale(1.1);
+}
+
+/* Projeto em destaque */
+.project.featured {
+    border: 2px solid var(--hover-color);
+    background: rgba(88, 166, 255, 0.05);
+}
+
+.project.featured:hover {
+    background: rgba(88, 166, 255, 0.1);
+}
+
+/* ===== TEXTOS ===== */
+.description-project,
+.repo-desc {
+    color: var(--text-secondary);
+}
+
+.title {
+    margin-top: 40px;
+    margin-bottom: 20px;
+    color: var(--hover-color);
+    text-align: center;
+}
+
+/* ===== LINKS ===== */
+.projeto a {
+    color: var(--hover-color);
+    text-decoration: none;
+}
+
+.projeto a:hover {
+    color: var(--hover-color-fort);
+}
+
+.links-project {
+    margin-top: 10px;
+    color: var(--button-bg)
+}
+
+/* ===== IMAGEM ===== */
+.img-projeto {
+    max-width: 100%;
+    max-height: 120px;
+    object-fit: contain;
+    margin: 10px auto;
+    transition: 0.3s;
+}
+
+.img-projeto:hover {
+    transform: scale(1.2);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: var(--background-color);
+    padding: 20px;
+    text-align: center;
+    border-top: 1px solid var(--border-color);
+}
+
+.link-footer {
+    color: var(--hover-color);
+}
+
+.link-footer:hover {
+    color: var(--hover-color-fort);
+}
+
+/* ===== RESPONSIVO ===== */
+@media (max-width: 900px) {
+    #projeto-github {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    #projeto-github {
+        grid-template-columns: 1fr;
+    }
+
+    .ul-header {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
